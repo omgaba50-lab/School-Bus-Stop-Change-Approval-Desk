@@ -1,0 +1,23 @@
+PROJECT: School Bus Stop Change Approval Desk
+
+Main features:
+- Student registration
+- Bus, route and stop listing
+- Temporary/permanent pickup-stop requests
+- Route stop validation
+- Effective-date validation
+- Request status workflow
+- Approval updates student allocation only after approval
+- Rejection of requests
+- Route-wise passenger list
+- Pending and approved request reports
+
+Java concepts:
+- Classes and objects
+- Encapsulation
+- Exception handling and custom exceptions
+- JDBC and PreparedStatement
+- SQL joins, transactions and generated keys
+- Scanner-based console menu
+
+The code is intentionally beginner-friendly and avoids Stream API.
